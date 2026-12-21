@@ -12,7 +12,15 @@ from string import printable
 from datetime import datetime
 from dateutil.relativedelta import relativedelta
 from .event_groups import *
-from cryptography.hazmat.primitives.keywrap import aes_key_wrap, aes_key_unwrap
+try:
+    from cryptography.hazmat.primitives.keywrap import aes_key_wrap, aes_key_unwrap
+except:
+    def aes_key_wrap(a, b):
+        raise NotImplementedError('{} not implemented'.format('aes_key_wrap'))
+
+    def aes_key_unwrap(a, b):
+        raise NotImplementedError('{} not implemented'.format('aes_key_unwrap'))
+
 from binascii import hexlify, unhexlify
 
 TZ = timezone('Europe/Madrid')
