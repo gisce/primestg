@@ -9,7 +9,8 @@ equipos = {
                         'equipment_type': 'contador',
                         'fases': 'monofasico',
                         'tipo_pm': 't5',
-                        'medida': 'directa'
+                        'medida': 'directa',
+                        'cyber': 'no'
                     }
                 }
             }
@@ -25,7 +26,22 @@ equipos = {
                         'equipment_type': 'contador',
                         'fases': 'monofasico',
                         'tipo_pm': 't5',
-                        'medida': 'directa'
+                        'medida': 'directa',
+                        'cyber': 'no'
+                    }
+                }
+            }
+        }
+    },
+    'ORMAZABAL':{
+        'prefix': 'ORM',
+        'marca': 'ORMAZABAL',
+        'manufacturers': {
+            'C': {
+                'models':{
+                    'UR': {
+                        'equipment_type': 'supervisor',
+                        'cyber': 'no'
                     }
                 }
             }
@@ -373,6 +389,10 @@ equipos = {
                         'fases': 'trifasico',
                         'medida': 'indirecta'
                     },
+                    'QJ':{
+                        'equipment_type': 'contador',
+                        'cyber': 'si'
+                    }
                 }
             }
         }
@@ -384,8 +404,13 @@ equipos = {
             'X': {
                 'models': {
                     'AA': {
-                        'equipment_type': 'contador'
+                        'equipment_type': 'contador',
+                        'cyber': 'si'
                     },
+                    'AC': {
+                        'equipment_type': 'contador',
+                        'cyber': 'si'
+                    }
                 }
             }
         }
