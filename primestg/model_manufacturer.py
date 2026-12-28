@@ -421,7 +421,8 @@ def get_marcas_dict():
     """Returns a dictionary like {id_fabricant: nom_marca}"""
     marcas = {}
 
-    for marca, dades in equipos.items():
+    for marca in sorted(equipos.keys(), reverse=True):
+        dades = equipos.get(marca)
         manufacturers = dades.get('manufacturers', {})
         for mfr_id in manufacturers.keys():
             marcas[mfr_id] = marca
